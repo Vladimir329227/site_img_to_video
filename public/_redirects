@@ -1,0 +1,7 @@
+# Netlify: прокси Hugging Face / Fal без CORS (пути должны совпадать с vite.config и inferenceFetch.ts)
+/__hf_proxy/hub/*    https://huggingface.co/:splat    200
+/__hf_proxy/router/*    https://router.huggingface.co/:splat    200
+/__hf_proxy/fal/*    https://fal.run/:splat    200
+/__hf_proxy/fal-queue/*    https://queue.fal.run/:splat    200
+
+/*    /index.html   200

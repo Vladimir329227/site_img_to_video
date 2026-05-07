@@ -1,0 +1,21 @@
+{
+  "rewrites": [
+    {
+      "source": "/__hf_proxy/hub/:path*",
+      "destination": "https://huggingface.co/:path*"
+    },
+    {
+      "source": "/__hf_proxy/router/:path*",
+      "destination": "https://router.huggingface.co/:path*"
+    },
+    {
+      "source": "/__hf_proxy/fal/:path*",
+      "destination": "https://fal.run/:path*"
+    },
+    {
+      "source": "/__hf_proxy/fal-queue/:path*",
+      "destination": "https://queue.fal.run/:path*"
+    },
+    { "source": "/(.*)", "destination": "/index.html" }
+  ]
+}
